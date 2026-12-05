@@ -1,0 +1,140 @@
+{
+  "run_id": "lr_G3",
+  "model": "lr",
+  "feature_group": "G3",
+  "seed": 0,
+  "n_train": 192,
+  "n_pred": 300,
+  "n_features": 29,
+  "feature_names": [
+    "det=arbitrary-send-eth",
+    "det=controlled-array-length",
+    "det=controlled-delegatecall",
+    "det=reentrancy-benign",
+    "det=reentrancy-eth",
+    "det=reentrancy-events",
+    "det=reentrancy-no-eth",
+    "det=reentrancy-unlimited-gas",
+    "det=suicidal",
+    "det=tx-origin",
+    "det=unchecked-lowlevel",
+    "det=unchecked-send",
+    "det=unchecked-transfer",
+    "fam=R",
+    "fam=A",
+    "fam=C",
+    "impact_ord",
+    "conf_ord",
+    "n_lines",
+    "agg_mean_conf",
+    "agg_mean_impact",
+    "agg_mean_n_lines",
+    "agg_n_A",
+    "agg_n_C",
+    "agg_n_R",
+    "agg_n_alerts",
+    "agg_n_detectors",
+    "agg_n_high_conf",
+    "agg_n_high_impact"
+  ],
+  "holdout": {
+    "split": "holdout",
+    "n": 108,
+    "precision": 0.7879,
+    "recall": 0.7429,
+    "f1": 0.7647,
+    "f1_ci": [
+      0.6429,
+      0.8611
+    ],
+    "fp_red": 0.9041,
+    "tp": 26,
+    "fp": 7,
+    "fn": 9,
+    "tn": 66,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 62,
+        "precision": 0.75,
+        "recall": 0.8182,
+        "f1": 0.7826,
+        "tp": 9,
+        "fp": 3,
+        "fn": 2,
+        "tn": 48
+      },
+      "A": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.2857,
+        "f1": 0.4444,
+        "tp": 2,
+        "fp": 0,
+        "fn": 5,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.7895,
+        "recall": 0.8824,
+        "f1": 0.8333,
+        "tp": 15,
+        "fp": 4,
+        "fn": 2,
+        "tn": 2
+      }
+    }
+  },
+  "full": {
+    "split": "full",
+    "n": 300,
+    "precision": 0.8796,
+    "recall": 0.8559,
+    "f1": 0.8676,
+    "f1_ci": [
+      0.8177,
+      0.9108
+    ],
+    "fp_red": 0.9312,
+    "tp": 95,
+    "fp": 13,
+    "fn": 16,
+    "tn": 176,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 159,
+        "precision": 0.8158,
+        "recall": 0.8611,
+        "f1": 0.8378,
+        "tp": 31,
+        "fp": 7,
+        "fn": 5,
+        "tn": 116
+      },
+      "A": {
+        "n": 67,
+        "precision": 1.0,
+        "recall": 0.4286,
+        "f1": 0.6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 8,
+        "tn": 53
+      },
+      "C": {
+        "n": 74,
+        "precision": 0.9062,
+        "recall": 0.9508,
+        "f1": 0.928,
+        "tp": 58,
+        "fp": 6,
+        "fn": 3,
+        "tn": 7
+      }
+    }
+  },
+  "pred_path": "C:\\code\\2025_2026\\quản trị an ninh mạng\\nonllm\\reports\\pred_lr_G3.jsonl",
+  "model_path": "C:\\code\\2025_2026\\quản trị an ninh mạng\\nonllm\\reports\\model_lr_G3.joblib"
+}

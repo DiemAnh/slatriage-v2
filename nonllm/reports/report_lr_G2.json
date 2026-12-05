@@ -1,0 +1,130 @@
+{
+  "run_id": "lr_G2",
+  "model": "lr",
+  "feature_group": "G2",
+  "seed": 0,
+  "n_train": 192,
+  "n_pred": 300,
+  "n_features": 19,
+  "feature_names": [
+    "det=arbitrary-send-eth",
+    "det=controlled-array-length",
+    "det=controlled-delegatecall",
+    "det=reentrancy-benign",
+    "det=reentrancy-eth",
+    "det=reentrancy-events",
+    "det=reentrancy-no-eth",
+    "det=reentrancy-unlimited-gas",
+    "det=suicidal",
+    "det=tx-origin",
+    "det=unchecked-lowlevel",
+    "det=unchecked-send",
+    "det=unchecked-transfer",
+    "fam=R",
+    "fam=A",
+    "fam=C",
+    "impact_ord",
+    "conf_ord",
+    "n_lines"
+  ],
+  "holdout": {
+    "split": "holdout",
+    "n": 108,
+    "precision": 0.7879,
+    "recall": 0.7429,
+    "f1": 0.7647,
+    "f1_ci": [
+      0.6296,
+      0.8615
+    ],
+    "fp_red": 0.9041,
+    "tp": 26,
+    "fp": 7,
+    "fn": 9,
+    "tn": 66,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 62,
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1": 0.7273,
+        "tp": 8,
+        "fp": 3,
+        "fn": 3,
+        "tn": 48
+      },
+      "A": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.8095,
+        "recall": 1.0,
+        "f1": 0.8947,
+        "tp": 17,
+        "fp": 4,
+        "fn": 0,
+        "tn": 2
+      }
+    }
+  },
+  "full": {
+    "split": "full",
+    "n": 300,
+    "precision": 0.8288,
+    "recall": 0.8288,
+    "f1": 0.8288,
+    "f1_ci": [
+      0.7713,
+      0.8785
+    ],
+    "fp_red": 0.8995,
+    "tp": 92,
+    "fp": 19,
+    "fn": 19,
+    "tn": 170,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 159,
+        "precision": 0.7105,
+        "recall": 0.75,
+        "f1": 0.7297,
+        "tp": 27,
+        "fp": 11,
+        "fn": 9,
+        "tn": 112
+      },
+      "A": {
+        "n": 67,
+        "precision": 0.8,
+        "recall": 0.2857,
+        "f1": 0.4211,
+        "tp": 4,
+        "fp": 1,
+        "fn": 10,
+        "tn": 52
+      },
+      "C": {
+        "n": 74,
+        "precision": 0.8971,
+        "recall": 1.0,
+        "f1": 0.9457,
+        "tp": 61,
+        "fp": 7,
+        "fn": 0,
+        "tn": 6
+      }
+    }
+  },
+  "pred_path": "C:\\code\\2025_2026\\quản trị an ninh mạng\\nonllm\\reports\\pred_lr_G2.jsonl",
+  "model_path": "C:\\code\\2025_2026\\quản trị an ninh mạng\\nonllm\\reports\\model_lr_G2.joblib"
+}

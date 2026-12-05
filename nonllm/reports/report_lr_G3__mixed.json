@@ -1,0 +1,325 @@
+{
+  "run_id": "lr_G3__mixed",
+  "train_pool": "mixed",
+  "n_train": 7147,
+  "train_desc": {
+    "n": 7147,
+    "label": {
+      "keep": 4317,
+      "drop": 2830
+    },
+    "family": {
+      "A": 4380,
+      "C": 982,
+      "R": 1785
+    },
+    "detectors": 13,
+    "sources": 277,
+    "origin": {
+      "curated": 192,
+      "solidifi": 6955
+    }
+  },
+  "model": "lr",
+  "feature_group": "G3",
+  "n_features": 29,
+  "seed": 0,
+  "evals": {
+    "curated_holdout": {
+      "split": "curated_holdout",
+      "n": 108,
+      "precision": 0.617,
+      "recall": 0.8286,
+      "f1": 0.7073,
+      "f1_ci": [
+        0.5714,
+        0.8
+      ],
+      "fp_red": 0.7534,
+      "tp": 29,
+      "fp": 18,
+      "fn": 6,
+      "tn": 55,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 62,
+          "precision": 0.4783,
+          "recall": 1.0,
+          "f1": 0.6471,
+          "tp": 11,
+          "fp": 12,
+          "fn": 0,
+          "tn": 39
+        },
+        "A": {
+          "n": 23,
+          "precision": 1.0,
+          "recall": 0.1429,
+          "f1": 0.25,
+          "tp": 1,
+          "fp": 0,
+          "fn": 6,
+          "tn": 16
+        },
+        "C": {
+          "n": 23,
+          "precision": 0.7391,
+          "recall": 1.0,
+          "f1": 0.85,
+          "tp": 17,
+          "fp": 6,
+          "fn": 0,
+          "tn": 0
+        }
+      }
+    },
+    "curated_full": {
+      "split": "curated_full",
+      "n": 300,
+      "precision": 0.7259,
+      "recall": 0.8829,
+      "f1": 0.7967,
+      "f1_ci": [
+        0.7404,
+        0.848
+      ],
+      "fp_red": 0.8042,
+      "tp": 98,
+      "fp": 37,
+      "fn": 13,
+      "tn": 152,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 159,
+          "precision": 0.5323,
+          "recall": 0.9167,
+          "f1": 0.6735,
+          "tp": 33,
+          "fp": 29,
+          "fn": 3,
+          "tn": 94
+        },
+        "A": {
+          "n": 67,
+          "precision": 1.0,
+          "recall": 0.2857,
+          "f1": 0.4444,
+          "tp": 4,
+          "fp": 0,
+          "fn": 10,
+          "tn": 53
+        },
+        "C": {
+          "n": 74,
+          "precision": 0.8841,
+          "recall": 1.0,
+          "f1": 0.9385,
+          "tp": 61,
+          "fp": 8,
+          "fn": 0,
+          "tn": 5
+        }
+      }
+    },
+    "curated_train": {
+      "split": "curated_train",
+      "n": 192,
+      "precision": 0.7841,
+      "recall": 0.9079,
+      "f1": 0.8415,
+      "f1_ci": [
+        0.7805,
+        0.9012
+      ],
+      "fp_red": 0.8362,
+      "tp": 69,
+      "fp": 19,
+      "fn": 7,
+      "tn": 97,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 97,
+          "precision": 0.5641,
+          "recall": 0.88,
+          "f1": 0.6875,
+          "tp": 22,
+          "fp": 17,
+          "fn": 3,
+          "tn": 55
+        },
+        "A": {
+          "n": 44,
+          "precision": 1.0,
+          "recall": 0.4286,
+          "f1": 0.6,
+          "tp": 3,
+          "fp": 0,
+          "fn": 4,
+          "tn": 37
+        },
+        "C": {
+          "n": 51,
+          "precision": 0.9565,
+          "recall": 1.0,
+          "f1": 0.9778,
+          "tp": 44,
+          "fp": 2,
+          "fn": 0,
+          "tn": 5
+        }
+      }
+    },
+    "solidifi_all": {
+      "split": "solidifi_all",
+      "n": 6955,
+      "precision": 0.9884,
+      "recall": 0.9828,
+      "f1": 0.9856,
+      "f1_ci": [
+        0.9831,
+        0.9881
+      ],
+      "fp_red": 0.9819,
+      "tp": 4168,
+      "fp": 49,
+      "fn": 73,
+      "tn": 2665,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 1688,
+          "precision": 0.9699,
+          "recall": 0.9776,
+          "f1": 0.9738,
+          "tp": 1354,
+          "fp": 42,
+          "fn": 31,
+          "tn": 261
+        },
+        "A": {
+          "n": 4336,
+          "precision": 0.9989,
+          "recall": 0.9824,
+          "f1": 0.9906,
+          "tp": 1899,
+          "fp": 2,
+          "fn": 34,
+          "tn": 2401
+        },
+        "C": {
+          "n": 931,
+          "precision": 0.9946,
+          "recall": 0.9913,
+          "f1": 0.9929,
+          "tp": 915,
+          "fp": 5,
+          "fn": 8,
+          "tn": 3
+        }
+      }
+    }
+  },
+  "holdout_f1": 0.7073,
+  "holdout": {
+    "split": "curated_holdout",
+    "n": 108,
+    "precision": 0.617,
+    "recall": 0.8286,
+    "f1": 0.7073,
+    "f1_ci": [
+      0.5714,
+      0.8
+    ],
+    "fp_red": 0.7534,
+    "tp": 29,
+    "fp": 18,
+    "fn": 6,
+    "tn": 55,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 62,
+        "precision": 0.4783,
+        "recall": 1.0,
+        "f1": 0.6471,
+        "tp": 11,
+        "fp": 12,
+        "fn": 0,
+        "tn": 39
+      },
+      "A": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.7391,
+        "recall": 1.0,
+        "f1": 0.85,
+        "tp": 17,
+        "fp": 6,
+        "fn": 0,
+        "tn": 0
+      }
+    }
+  },
+  "lr_top_weights": [
+    {
+      "feature": "agg_n_C",
+      "coef": -3.559
+    },
+    {
+      "feature": "agg_n_high_impact",
+      "coef": -3.1618
+    },
+    {
+      "feature": "agg_n_A",
+      "coef": 2.0403
+    },
+    {
+      "feature": "fam=C",
+      "coef": 2.0303
+    },
+    {
+      "feature": "det=unchecked-send",
+      "coef": 2.007
+    },
+    {
+      "feature": "det=arbitrary-send-eth",
+      "coef": -1.5956
+    },
+    {
+      "feature": "agg_n_R",
+      "coef": 1.5922
+    },
+    {
+      "feature": "agg_n_alerts",
+      "coef": 1.4857
+    },
+    {
+      "feature": "fam=A",
+      "coef": -1.2138
+    },
+    {
+      "feature": "agg_n_high_conf",
+      "coef": -0.836
+    },
+    {
+      "feature": "det=reentrancy-events",
+      "coef": -0.8158
+    },
+    {
+      "feature": "agg_mean_impact",
+      "coef": 0.6467
+    }
+  ]
+}

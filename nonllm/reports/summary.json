@@ -1,0 +1,302 @@
+[
+  {
+    "run_id": "hgb_G3",
+    "model": "hgb",
+    "feature_group": "G3",
+    "n_features": 29,
+    "n_train": 192,
+    "holdout_f1": 0.8125,
+    "holdout_p": 0.8966,
+    "holdout_r": 0.7429,
+    "holdout_fp_red": 0.9589,
+    "holdout_tp_fp_fn": "26/3/9",
+    "holdout_f1_ci": [
+      0.6984,
+      0.9123
+    ],
+    "full_f1": 0.9444,
+    "full_fp_red": 0.9841,
+    "by_family_holdout": {
+      "R": {
+        "n": 62,
+        "precision": 0.9,
+        "recall": 0.8182,
+        "f1": 0.8571,
+        "tp": 9,
+        "fp": 1,
+        "fn": 2,
+        "tn": 50
+      },
+      "A": {
+        "n": 23,
+        "precision": 0.8,
+        "recall": 0.5714,
+        "f1": 0.6667,
+        "tp": 4,
+        "fp": 1,
+        "fn": 3,
+        "tn": 15
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.9286,
+        "recall": 0.7647,
+        "f1": 0.8387,
+        "tp": 13,
+        "fp": 1,
+        "fn": 4,
+        "tn": 5
+      }
+    }
+  },
+  {
+    "run_id": "hgb_G2",
+    "model": "hgb",
+    "feature_group": "G2",
+    "n_features": 19,
+    "n_train": 192,
+    "holdout_f1": 0.7879,
+    "holdout_p": 0.8387,
+    "holdout_r": 0.7429,
+    "holdout_fp_red": 0.9315,
+    "holdout_tp_fp_fn": "26/5/9",
+    "holdout_f1_ci": [
+      0.6667,
+      0.8814
+    ],
+    "full_f1": 0.8688,
+    "full_fp_red": 0.9259,
+    "by_family_holdout": {
+      "R": {
+        "n": 62,
+        "precision": 0.8182,
+        "recall": 0.8182,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 2,
+        "fn": 2,
+        "tn": 49
+      },
+      "A": {
+        "n": 23,
+        "precision": 0.5,
+        "recall": 0.2857,
+        "f1": 0.3636,
+        "tp": 2,
+        "fp": 2,
+        "fn": 5,
+        "tn": 14
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.9375,
+        "recall": 0.8824,
+        "f1": 0.9091,
+        "tp": 15,
+        "fp": 1,
+        "fn": 2,
+        "tn": 5
+      }
+    }
+  },
+  {
+    "run_id": "lr_G1",
+    "model": "lr",
+    "feature_group": "G1",
+    "n_features": 13,
+    "n_train": 192,
+    "holdout_f1": 0.7647,
+    "holdout_p": 0.7879,
+    "holdout_r": 0.7429,
+    "holdout_fp_red": 0.9041,
+    "holdout_tp_fp_fn": "26/7/9",
+    "holdout_f1_ci": [
+      0.6296,
+      0.8615
+    ],
+    "full_f1": 0.8288,
+    "full_fp_red": 0.8995,
+    "by_family_holdout": {
+      "R": {
+        "n": 62,
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1": 0.7273,
+        "tp": 8,
+        "fp": 3,
+        "fn": 3,
+        "tn": 48
+      },
+      "A": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.8095,
+        "recall": 1.0,
+        "f1": 0.8947,
+        "tp": 17,
+        "fp": 4,
+        "fn": 0,
+        "tn": 2
+      }
+    }
+  },
+  {
+    "run_id": "lr_G2",
+    "model": "lr",
+    "feature_group": "G2",
+    "n_features": 19,
+    "n_train": 192,
+    "holdout_f1": 0.7647,
+    "holdout_p": 0.7879,
+    "holdout_r": 0.7429,
+    "holdout_fp_red": 0.9041,
+    "holdout_tp_fp_fn": "26/7/9",
+    "holdout_f1_ci": [
+      0.6296,
+      0.8615
+    ],
+    "full_f1": 0.8288,
+    "full_fp_red": 0.8995,
+    "by_family_holdout": {
+      "R": {
+        "n": 62,
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1": 0.7273,
+        "tp": 8,
+        "fp": 3,
+        "fn": 3,
+        "tn": 48
+      },
+      "A": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.8095,
+        "recall": 1.0,
+        "f1": 0.8947,
+        "tp": 17,
+        "fp": 4,
+        "fn": 0,
+        "tn": 2
+      }
+    }
+  },
+  {
+    "run_id": "lr_G3",
+    "model": "lr",
+    "feature_group": "G3",
+    "n_features": 29,
+    "n_train": 192,
+    "holdout_f1": 0.7647,
+    "holdout_p": 0.7879,
+    "holdout_r": 0.7429,
+    "holdout_fp_red": 0.9041,
+    "holdout_tp_fp_fn": "26/7/9",
+    "holdout_f1_ci": [
+      0.6429,
+      0.8611
+    ],
+    "full_f1": 0.8676,
+    "full_fp_red": 0.9312,
+    "by_family_holdout": {
+      "R": {
+        "n": 62,
+        "precision": 0.75,
+        "recall": 0.8182,
+        "f1": 0.7826,
+        "tp": 9,
+        "fp": 3,
+        "fn": 2,
+        "tn": 48
+      },
+      "A": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.2857,
+        "f1": 0.4444,
+        "tp": 2,
+        "fp": 0,
+        "fn": 5,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.7895,
+        "recall": 0.8824,
+        "f1": 0.8333,
+        "tp": 15,
+        "fp": 4,
+        "fn": 2,
+        "tn": 2
+      }
+    }
+  },
+  {
+    "run_id": "hgb_G1",
+    "model": "hgb",
+    "feature_group": "G1",
+    "n_features": 13,
+    "n_train": 192,
+    "holdout_f1": 0.6429,
+    "holdout_p": 0.8571,
+    "holdout_r": 0.5143,
+    "holdout_fp_red": 0.9589,
+    "holdout_tp_fp_fn": "18/3/17",
+    "holdout_f1_ci": [
+      0.4706,
+      0.7742
+    ],
+    "full_f1": 0.7411,
+    "full_fp_red": 0.9312,
+    "by_family_holdout": {
+      "R": {
+        "n": 62,
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1": 0.7273,
+        "tp": 8,
+        "fp": 3,
+        "fn": 3,
+        "tn": 48
+      },
+      "A": {
+        "n": 23,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.5882,
+        "f1": 0.7407,
+        "tp": 10,
+        "fp": 0,
+        "fn": 7,
+        "tn": 6
+      }
+    }
+  }
+]

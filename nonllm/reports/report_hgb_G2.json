@@ -1,0 +1,130 @@
+{
+  "run_id": "hgb_G2",
+  "model": "hgb",
+  "feature_group": "G2",
+  "seed": 0,
+  "n_train": 192,
+  "n_pred": 300,
+  "n_features": 19,
+  "feature_names": [
+    "det=arbitrary-send-eth",
+    "det=controlled-array-length",
+    "det=controlled-delegatecall",
+    "det=reentrancy-benign",
+    "det=reentrancy-eth",
+    "det=reentrancy-events",
+    "det=reentrancy-no-eth",
+    "det=reentrancy-unlimited-gas",
+    "det=suicidal",
+    "det=tx-origin",
+    "det=unchecked-lowlevel",
+    "det=unchecked-send",
+    "det=unchecked-transfer",
+    "fam=R",
+    "fam=A",
+    "fam=C",
+    "impact_ord",
+    "conf_ord",
+    "n_lines"
+  ],
+  "holdout": {
+    "split": "holdout",
+    "n": 108,
+    "precision": 0.8387,
+    "recall": 0.7429,
+    "f1": 0.7879,
+    "f1_ci": [
+      0.6667,
+      0.8814
+    ],
+    "fp_red": 0.9315,
+    "tp": 26,
+    "fp": 5,
+    "fn": 9,
+    "tn": 68,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 62,
+        "precision": 0.8182,
+        "recall": 0.8182,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 2,
+        "fn": 2,
+        "tn": 49
+      },
+      "A": {
+        "n": 23,
+        "precision": 0.5,
+        "recall": 0.2857,
+        "f1": 0.3636,
+        "tp": 2,
+        "fp": 2,
+        "fn": 5,
+        "tn": 14
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.9375,
+        "recall": 0.8824,
+        "f1": 0.9091,
+        "tp": 15,
+        "fp": 1,
+        "fn": 2,
+        "tn": 5
+      }
+    }
+  },
+  "full": {
+    "split": "full",
+    "n": 300,
+    "precision": 0.8727,
+    "recall": 0.8649,
+    "f1": 0.8688,
+    "f1_ci": [
+      0.8168,
+      0.9127
+    ],
+    "fp_red": 0.9259,
+    "tp": 96,
+    "fp": 14,
+    "fn": 15,
+    "tn": 175,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 159,
+        "precision": 0.8158,
+        "recall": 0.8611,
+        "f1": 0.8378,
+        "tp": 31,
+        "fp": 7,
+        "fn": 5,
+        "tn": 116
+      },
+      "A": {
+        "n": 67,
+        "precision": 0.6,
+        "recall": 0.4286,
+        "f1": 0.5,
+        "tp": 6,
+        "fp": 4,
+        "fn": 8,
+        "tn": 49
+      },
+      "C": {
+        "n": 74,
+        "precision": 0.9516,
+        "recall": 0.9672,
+        "f1": 0.9593,
+        "tp": 59,
+        "fp": 3,
+        "fn": 2,
+        "tn": 10
+      }
+    }
+  },
+  "pred_path": "C:\\code\\2025_2026\\quản trị an ninh mạng\\nonllm\\reports\\pred_hgb_G2.jsonl",
+  "model_path": "C:\\code\\2025_2026\\quản trị an ninh mạng\\nonllm\\reports\\model_hgb_G2.joblib"
+}

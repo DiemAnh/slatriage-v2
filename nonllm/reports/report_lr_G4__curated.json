@@ -1,0 +1,321 @@
+{
+  "run_id": "lr_G4__curated",
+  "train_pool": "curated",
+  "n_train": 192,
+  "train_desc": {
+    "n": 192,
+    "label": {
+      "keep": 76,
+      "drop": 116
+    },
+    "family": {
+      "A": 44,
+      "C": 51,
+      "R": 97
+    },
+    "detectors": 13,
+    "sources": 77,
+    "origin": {
+      "curated": 192
+    }
+  },
+  "model": "lr",
+  "feature_group": "G4",
+  "n_features": 32,
+  "seed": 0,
+  "evals": {
+    "curated_holdout": {
+      "split": "curated_holdout",
+      "n": 108,
+      "precision": 0.8387,
+      "recall": 0.7429,
+      "f1": 0.7879,
+      "f1_ci": [
+        0.6667,
+        0.8831
+      ],
+      "fp_red": 0.9315,
+      "tp": 26,
+      "fp": 5,
+      "fn": 9,
+      "tn": 68,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 62,
+          "precision": 0.8889,
+          "recall": 0.7273,
+          "f1": 0.8,
+          "tp": 8,
+          "fp": 1,
+          "fn": 3,
+          "tn": 50
+        },
+        "A": {
+          "n": 23,
+          "precision": 1.0,
+          "recall": 0.2857,
+          "f1": 0.4444,
+          "tp": 2,
+          "fp": 0,
+          "fn": 5,
+          "tn": 16
+        },
+        "C": {
+          "n": 23,
+          "precision": 0.8,
+          "recall": 0.9412,
+          "f1": 0.8649,
+          "tp": 16,
+          "fp": 4,
+          "fn": 1,
+          "tn": 2
+        }
+      }
+    },
+    "curated_full": {
+      "split": "curated_full",
+      "n": 300,
+      "precision": 0.8661,
+      "recall": 0.8739,
+      "f1": 0.87,
+      "f1_ci": [
+        0.8205,
+        0.9124
+      ],
+      "fp_red": 0.9206,
+      "tp": 97,
+      "fp": 15,
+      "fn": 14,
+      "tn": 174,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 159,
+          "precision": 0.7838,
+          "recall": 0.8056,
+          "f1": 0.7945,
+          "tp": 29,
+          "fp": 8,
+          "fn": 7,
+          "tn": 115
+        },
+        "A": {
+          "n": 67,
+          "precision": 0.8889,
+          "recall": 0.5714,
+          "f1": 0.6957,
+          "tp": 8,
+          "fp": 1,
+          "fn": 6,
+          "tn": 52
+        },
+        "C": {
+          "n": 74,
+          "precision": 0.9091,
+          "recall": 0.9836,
+          "f1": 0.9449,
+          "tp": 60,
+          "fp": 6,
+          "fn": 1,
+          "tn": 7
+        }
+      }
+    },
+    "curated_train": {
+      "split": "curated_train",
+      "n": 192,
+      "precision": 0.8765,
+      "recall": 0.9342,
+      "f1": 0.9045,
+      "f1_ci": [
+        0.8553,
+        0.9492
+      ],
+      "fp_red": 0.9138,
+      "tp": 71,
+      "fp": 10,
+      "fn": 5,
+      "tn": 106,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 97,
+          "precision": 0.75,
+          "recall": 0.84,
+          "f1": 0.7925,
+          "tp": 21,
+          "fp": 7,
+          "fn": 4,
+          "tn": 65
+        },
+        "A": {
+          "n": 44,
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571,
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "tn": 36
+        },
+        "C": {
+          "n": 51,
+          "precision": 0.9565,
+          "recall": 1.0,
+          "f1": 0.9778,
+          "tp": 44,
+          "fp": 2,
+          "fn": 0,
+          "tn": 5
+        }
+      }
+    },
+    "solidifi_all": {
+      "split": "solidifi_all",
+      "n": 6955,
+      "precision": 0.979,
+      "recall": 0.8232,
+      "f1": 0.8943,
+      "f1_ci": null,
+      "fp_red": 0.9724,
+      "tp": 3491,
+      "fp": 75,
+      "fn": 750,
+      "tn": 2639,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 1688,
+          "precision": 0.9305,
+          "recall": 0.4643,
+          "f1": 0.6195,
+          "tp": 643,
+          "fp": 48,
+          "fn": 742,
+          "tn": 255
+        },
+        "A": {
+          "n": 4336,
+          "precision": 0.9882,
+          "recall": 1.0,
+          "f1": 0.9941,
+          "tp": 1933,
+          "fp": 23,
+          "fn": 0,
+          "tn": 2380
+        },
+        "C": {
+          "n": 931,
+          "precision": 0.9956,
+          "recall": 0.9913,
+          "f1": 0.9935,
+          "tp": 915,
+          "fp": 4,
+          "fn": 8,
+          "tn": 4
+        }
+      }
+    }
+  },
+  "holdout_f1": 0.7879,
+  "holdout": {
+    "split": "curated_holdout",
+    "n": 108,
+    "precision": 0.8387,
+    "recall": 0.7429,
+    "f1": 0.7879,
+    "f1_ci": [
+      0.6667,
+      0.8831
+    ],
+    "fp_red": 0.9315,
+    "tp": 26,
+    "fp": 5,
+    "fn": 9,
+    "tn": 68,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 62,
+        "precision": 0.8889,
+        "recall": 0.7273,
+        "f1": 0.8,
+        "tp": 8,
+        "fp": 1,
+        "fn": 3,
+        "tn": 50
+      },
+      "A": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.2857,
+        "f1": 0.4444,
+        "tp": 2,
+        "fp": 0,
+        "fn": 5,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.8,
+        "recall": 0.9412,
+        "f1": 0.8649,
+        "tp": 16,
+        "fp": 4,
+        "fn": 1,
+        "tn": 2
+      }
+    }
+  },
+  "lr_top_weights": [
+    {
+      "feature": "snip_chars",
+      "coef": -1.4124
+    },
+    {
+      "feature": "snip_delegatecall",
+      "coef": -1.0785
+    },
+    {
+      "feature": "snip_msg_sender",
+      "coef": 1.0156
+    },
+    {
+      "feature": "snip_tx_origin",
+      "coef": 0.9055
+    },
+    {
+      "feature": "det=unchecked-lowlevel",
+      "coef": 0.8377
+    },
+    {
+      "feature": "det=reentrancy-events",
+      "coef": -0.8287
+    },
+    {
+      "feature": "snip_lines",
+      "coef": -0.7672
+    },
+    {
+      "feature": "fam=C",
+      "coef": 0.7458
+    },
+    {
+      "feature": "snip_selfdestruct",
+      "coef": 0.7338
+    },
+    {
+      "feature": "det=reentrancy-benign",
+      "coef": -0.6576
+    },
+    {
+      "feature": "det=reentrancy-eth",
+      "coef": 0.6473
+    },
+    {
+      "feature": "snip_assert_",
+      "coef": 0.5811
+    }
+  ]
+}

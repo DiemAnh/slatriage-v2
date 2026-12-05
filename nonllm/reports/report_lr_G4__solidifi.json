@@ -1,0 +1,324 @@
+{
+  "run_id": "lr_G4__solidifi",
+  "train_pool": "solidifi",
+  "n_train": 6955,
+  "train_desc": {
+    "n": 6955,
+    "label": {
+      "drop": 2714,
+      "keep": 4241
+    },
+    "family": {
+      "A": 4336,
+      "R": 1688,
+      "C": 931
+    },
+    "detectors": 11,
+    "sources": 200,
+    "origin": {
+      "solidifi": 6955
+    }
+  },
+  "model": "lr",
+  "feature_group": "G4",
+  "n_features": 30,
+  "seed": 0,
+  "evals": {
+    "curated_holdout": {
+      "split": "curated_holdout",
+      "n": 108,
+      "precision": 0.7297,
+      "recall": 0.7714,
+      "f1": 0.75,
+      "f1_ci": [
+        0.6182,
+        0.8378
+      ],
+      "fp_red": 0.863,
+      "tp": 27,
+      "fp": 10,
+      "fn": 8,
+      "tn": 63,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 62,
+          "precision": 0.6,
+          "recall": 0.8182,
+          "f1": 0.6923,
+          "tp": 9,
+          "fp": 6,
+          "fn": 2,
+          "tn": 45
+        },
+        "A": {
+          "n": 23,
+          "precision": 1.0,
+          "recall": 0.1429,
+          "f1": 0.25,
+          "tp": 1,
+          "fp": 0,
+          "fn": 6,
+          "tn": 16
+        },
+        "C": {
+          "n": 23,
+          "precision": 0.8095,
+          "recall": 1.0,
+          "f1": 0.8947,
+          "tp": 17,
+          "fp": 4,
+          "fn": 0,
+          "tn": 2
+        }
+      }
+    },
+    "curated_full": {
+      "split": "curated_full",
+      "n": 300,
+      "precision": 0.6857,
+      "recall": 0.8649,
+      "f1": 0.7649,
+      "f1_ci": [
+        0.7054,
+        0.8195
+      ],
+      "fp_red": 0.7672,
+      "tp": 96,
+      "fp": 44,
+      "fn": 15,
+      "tn": 145,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 159,
+          "precision": 0.5,
+          "recall": 0.8889,
+          "f1": 0.64,
+          "tp": 32,
+          "fp": 32,
+          "fn": 4,
+          "tn": 91
+        },
+        "A": {
+          "n": 67,
+          "precision": 0.6,
+          "recall": 0.2143,
+          "f1": 0.3158,
+          "tp": 3,
+          "fp": 2,
+          "fn": 11,
+          "tn": 51
+        },
+        "C": {
+          "n": 74,
+          "precision": 0.8592,
+          "recall": 1.0,
+          "f1": 0.9242,
+          "tp": 61,
+          "fp": 10,
+          "fn": 0,
+          "tn": 3
+        }
+      }
+    },
+    "curated_train": {
+      "split": "curated_train",
+      "n": 192,
+      "precision": 0.6699,
+      "recall": 0.9079,
+      "f1": 0.7709,
+      "f1_ci": [
+        0.7059,
+        0.8421
+      ],
+      "fp_red": 0.7069,
+      "tp": 69,
+      "fp": 34,
+      "fn": 7,
+      "tn": 82,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 97,
+          "precision": 0.4694,
+          "recall": 0.92,
+          "f1": 0.6216,
+          "tp": 23,
+          "fp": 26,
+          "fn": 2,
+          "tn": 46
+        },
+        "A": {
+          "n": 44,
+          "precision": 0.5,
+          "recall": 0.2857,
+          "f1": 0.3636,
+          "tp": 2,
+          "fp": 2,
+          "fn": 5,
+          "tn": 35
+        },
+        "C": {
+          "n": 51,
+          "precision": 0.88,
+          "recall": 1.0,
+          "f1": 0.9362,
+          "tp": 44,
+          "fp": 6,
+          "fn": 0,
+          "tn": 1
+        }
+      }
+    },
+    "solidifi_all": {
+      "split": "solidifi_all",
+      "n": 6955,
+      "precision": 0.9879,
+      "recall": 0.9844,
+      "f1": 0.9862,
+      "f1_ci": [
+        0.9839,
+        0.9886
+      ],
+      "fp_red": 0.9812,
+      "tp": 4175,
+      "fp": 51,
+      "fn": 66,
+      "tn": 2663,
+      "n_missing": 0,
+      "by_family": {
+        "R": {
+          "n": 1688,
+          "precision": 0.9683,
+          "recall": 0.9704,
+          "f1": 0.9693,
+          "tp": 1344,
+          "fp": 44,
+          "fn": 41,
+          "tn": 259
+        },
+        "A": {
+          "n": 4336,
+          "precision": 0.9984,
+          "recall": 0.9907,
+          "f1": 0.9945,
+          "tp": 1915,
+          "fp": 3,
+          "fn": 18,
+          "tn": 2400
+        },
+        "C": {
+          "n": 931,
+          "precision": 0.9957,
+          "recall": 0.9924,
+          "f1": 0.994,
+          "tp": 916,
+          "fp": 4,
+          "fn": 7,
+          "tn": 4
+        }
+      }
+    }
+  },
+  "holdout_f1": 0.75,
+  "holdout": {
+    "split": "curated_holdout",
+    "n": 108,
+    "precision": 0.7297,
+    "recall": 0.7714,
+    "f1": 0.75,
+    "f1_ci": [
+      0.6182,
+      0.8378
+    ],
+    "fp_red": 0.863,
+    "tp": 27,
+    "fp": 10,
+    "fn": 8,
+    "tn": 63,
+    "n_missing": 0,
+    "by_family": {
+      "R": {
+        "n": 62,
+        "precision": 0.6,
+        "recall": 0.8182,
+        "f1": 0.6923,
+        "tp": 9,
+        "fp": 6,
+        "fn": 2,
+        "tn": 45
+      },
+      "A": {
+        "n": 23,
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "tn": 16
+      },
+      "C": {
+        "n": 23,
+        "precision": 0.8095,
+        "recall": 1.0,
+        "f1": 0.8947,
+        "tp": 17,
+        "fp": 4,
+        "fn": 0,
+        "tn": 2
+      }
+    }
+  },
+  "lr_top_weights": [
+    {
+      "feature": "snip_tx_origin",
+      "coef": 4.8123
+    },
+    {
+      "feature": "snip_msg_sender",
+      "coef": 2.1006
+    },
+    {
+      "feature": "det=unchecked-send",
+      "coef": 1.454
+    },
+    {
+      "feature": "fam=C",
+      "coef": 1.4468
+    },
+    {
+      "feature": "snip_transfer",
+      "coef": -1.4165
+    },
+    {
+      "feature": "snip_send",
+      "coef": -1.3105
+    },
+    {
+      "feature": "snip_require",
+      "coef": -1.2744
+    },
+    {
+      "feature": "det=reentrancy-no-eth",
+      "coef": -1.1294
+    },
+    {
+      "feature": "fam=A",
+      "coef": -1.0962
+    },
+    {
+      "feature": "det=reentrancy-events",
+      "coef": -0.9869
+    },
+    {
+      "feature": "det=reentrancy-benign",
+      "coef": -0.8021
+    },
+    {
+      "feature": "n_lines",
+      "coef": 0.7065
+    }
+  ]
+}
